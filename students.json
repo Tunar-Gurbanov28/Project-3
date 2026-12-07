@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Omar",
+        "login": "omar",
+        "grades": [
+            8,
+            10
+        ]
+    },
+    {
+        "name": "Alex",
+        "login": "alex",
+        "grades": [
+            12
+        ]
+    }
+]
